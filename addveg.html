@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPro - Vegetable Information</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom right, #1a1a1a, #333); /* Dark grey gradient */
+            color: white;
+            padding: 20px;
+        }
+        header {
+            background-color: #FEA116;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .back-symbol {
+            font-size: 24px; /* Adjust size of symbol */
+            color: white;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+        .card {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            background-color: rgba(255, 255, 255, 0.15); /* Semi-transparent white */
+            margin-bottom: 20px; /* Added margin for spacing */
+            border-radius: 8px; /* Slightly round corners */
+        }
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+        }
+        .card-img-top {
+            width: 100%;
+            height: 200px; /* Increased height for larger images */
+            object-fit: cover;
+        }
+        .card-title {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 1.25em;
+        }
+        .benefits {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: rgba(50, 50, 50, 0.8); /* Darker background */
+            padding: 10px;
+            transform: translateY(100%);
+            transition: transform 0.3s;
+            border-top: 1px solid #ddd;
+            text-align: left;
+            font-family: 'Georgia', serif;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .card:hover .benefits {
+            transform: translateY(0);
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #ddd;
+        }
+        .overlay {
+            position: relative;
+            width: 100%;
+            height: 200px; /* Adjust height as needed */
+            background-image: url('img/nw1.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: brightness(0.8); /* Darken the image */
+            margin-bottom: 20px;
+        }
+        .overlay-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            text-align: center;
+        }
+       .overlay-content h2, 
+.overlay-content p {
+	font-weight:bolder;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 10px; 
+    border-radius: 5px; 
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+            
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 class="animate__animated animate__fadeIn">NutriPro - Vegetable Information</h1>
+    <a href="nutriedu.html" class="back-symbol">
+        <i class="fas fa-arrow-left"></i>
+    </a>
+</header>
+
+<div class="overlay">
+    <div class="overlay-content">
+        <h2>Daily Consumption Benefits</h2>
+        <p>Incorporate these vegetables for optimal health and nutrition!</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card animate__animated animate__fadeInLeft">
+                <img src="uploads/carrot.jpg" class="card-img-top" alt="Carrot">
+                <h5 class="card-title">Carrot <i class="fas fa-carrot"></i></h5>
+                <div class="benefits">
+                    <p><strong>Benefits:</strong> Carrots are rich in beta-carotene, which the body converts into vitamin A. This nutrient is crucial for maintaining healthy vision, particularly in low-light conditions. Additionally, carrots contain antioxidants that can protect the body from harmful free radicals.</p>
+                    <p><strong>Nutrients:</strong> Vitamin A: 835 mcg, Fiber: 2.8 g, Potassium: 320 mg, Vitamin K: 13.2 mcg.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card animate__animated animate__fadeInUp">
+                <img src="uploads/broccoli.jpg" class="card-img-top" alt="Broccoli">
+                <h5 class="card-title">Broccoli <i class="fas fa-leaf"></i></h5>
+                <div class="benefits">
+                    <p><strong>Benefits:</strong> Broccoli is a nutritional powerhouse, packed with vitamins C, K, and A. Its high fiber content supports digestive health, while various phytochemicals may help lower the risk of chronic diseases such as cancer and heart disease.</p>
+                    <p><strong>Nutrients:</strong> Vitamin C: 89.2 mg, Fiber: 2.6 g, Calcium: 47 mg, Iron: 0.7 mg.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card animate__animated animate__fadeInRight">
+                <img src="uploads/spinach.jpg" class="card-img-top" alt="Spinach">
+                <h5 class="card-title">Spinach <i class="fas fa-seedling"></i></h5>
+                <div class="benefits">
+                    <p><strong>Benefits:</strong> Spinach is rich in iron, which is essential for the production of red blood cells. Additionally, it contains a wide range of vitamins and minerals, including magnesium and potassium, which are vital for overall health and muscle function.</p>
+                    <p><strong>Nutrients:</strong> Iron: 2.7 mg, Fiber: 2.2 g, Calcium: 99 mg, Vitamin K: 483 mcg.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card animate__animated animate__fadeInLeft">
+                <img src="uploads/beetroot.jpg" class="card-img-top" alt="Beetroot">
+                <h5 class="card-title">Beetroot <i class="fas fa-bolt"></i></h5>
+                <div class="benefits">
+                    <p><strong>Benefits:</strong> Beetroot is known for its ability to enhance blood flow and reduce blood pressure. Its high nitrate content can improve athletic performance and stamina. Additionally, beets are rich in antioxidants that help fight inflammation.</p>
+                    <p><strong>Nutrients:</strong> Folate: 109 mcg, Fiber: 2.8 g, Vitamin C: 4 mg, Potassium: 305 mg.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card animate__animated animate__fadeInUp">
+                <img src="uploads/potato.jpg" class="card-img-top" alt="Potato">
+                <h5 class="card-title">Potato <i class="fas fa-potato"></i></h5>
+                <div class="benefits">
+                    <p><strong>Benefits:</strong> Potatoes are a versatile food source rich in carbohydrates, which provide energy. They also contain vitamins C and B6, which play essential roles in brain health and immune function. Additionally, they are high in potassium, which helps regulate blood pressure.</p>
+                    <p><strong>Nutrients:</strong> Vitamin C: 19.7 mg, Fiber: 2.2 g, Potassium: 425 mg, Vitamin B6: 0.2 mg.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card animate__animated animate__fadeInRight">
+                <img src="uploads/bell_pepper.jpg" class="card-img-top" alt="Bell Pepper">
+                <h5 class="card-title">Bell Pepper <i class="fas fa-pepper-hot"></i></h5>
+                <div class="benefits">
+                    <p><strong>Benefits:</strong> Bell peppers are an excellent source of vitamins A and C, which boost the immune system. They also contain antioxidants that protect against cellular damage and support eye health. Their vibrant colors indicate a variety of phytonutrients beneficial for health.</p>
+                    <p><strong>Nutrients:</strong> Vitamin A: 157 mcg, Vitamin C: 80.4 mg, Fiber: 2.1 g, Folate: 46 mcg.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card animate__animated animate__fadeInLeft">
+                <img src="uploads/tomato.jpg" class="card-img-top" alt="Tomato">
+                <h5 class="card-title">Tomato <i class="fas fa-tomato"></i></h5>
+                <div class="benefits">
+                    <p><strong>Benefits:</strong> Tomatoes are rich in lycopene, an antioxidant linked to many health benefits, including reduced risk of heart disease. They also provide hydration and essential vitamins, making them a great addition to any meal for overall health.</p>
+                    <p><strong>Nutrients:</strong> Vitamin C: 13.7 mg, Fiber: 1.5 g, Potassium: 237 mg, Vitamin K: 7.9 mcg.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card animate__animated animate__fadeInRight">
+                <img src="uploads/onion.jpg" class="card-img-top" alt="Onion">
+                <h5 class="card-title">Onion <i class="fas fa-onion"></i></h5>
+                <div class="benefits">
+                    <p><strong>Benefits:</strong> Onions are loaded with antioxidants and have anti-inflammatory properties. They support heart health by reducing cholesterol levels and may help control blood sugar levels, making them beneficial for diabetics.</p>
+                    <p><strong>Nutrients:</strong> Vitamin C: 7.4 mg, Fiber: 1.7 g, Manganese: 0.1 mg, Folate: 19 mcg.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2024 NutriPro. All Rights Reserved.</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition Quiz Game</title>
+    <style>body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: #fea116;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.question {
+    margin: 20px 0;
+    font-size: 1.5em;
+}
+
+.options {
+    list-style-type: none;
+    padding: 0;
+}
+
+.options li {
+    margin: 10px 0;
+}
+
+button {
+    background-color: #fea116;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e59a0e;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+</head>
+<body>
+    <div class="container">
+        <h1>Nutrition Quiz Game</h1>
+        <div id="quiz"></div>
+        <button id="nextButton" class="hidden">Next Question</button>
+        <button id="restartButton" class="hidden">Restart Quiz</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

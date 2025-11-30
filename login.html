@@ -1,0 +1,80 @@
+<?php
+if($_SESSION['USERID']==" ")
+{
+  header('location:login.html');
+}
+?>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NutriPro</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet"> 
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/login.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row justify-content-center">
+            <div class="col-12 col-sm-8 mb-5">
+                <div class="login-form">
+                    <!-- Add logo here -->
+                    <img src="img/nutrilogos.jpeg" alt="Logo" width="50" height="50"> 
+                    <h1>NutriPro Login</h1>
+                    <form name="sentMessage" id="contactForm" action="alog.php" method="post">
+                        <div class="form-group">
+                            <label for="lemail"><i class="fa fa-envelope"></i> Email:</label>
+                            <input type="email" class="form-control" id="lemail" name="uemail" placeholder="Enter email" required="required" data-validation-required-message="Please enter your email">
+                            <p class="help-block text-danger"></p>
+                        </div>
+                        <div class="form-group">
+                            <label for="fPassword"><i class="fa fa-lock"></i> Password:</label>
+                            <input type="password" class="form-control" id="fPassword"  name="upassword" placeholder="Enter password" required="required" data-validation-required-message="Please enter your password" maxlength="8">
+                            <span class="control-group" role="button" title="veiw password" id="passBtn"> 
+                                <i class="fa fa-eye-slash" aria-hidden="true" size="20"></i>
+                            </span>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary"><i class="fa fa-sign-in-alt" id="loginbtn" name="loginbtn"></i> Log In</button>
+                            <a href="#" class="float-right"><i class="fa fa-question-circle"></i> Forgot Password?</a>
+                            <a href="#" class="float-left"><i class="fa fa-user-plus"></i> Register</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        const PassBtn = document.querySelector('#passBtn'); 
+        PassBtn.addEventListener('click', () =>
+        { const input = document.querySelector('#fPassword'); 
+        input.getAttribute('type') === 'password' ? input.setAttribute('type', 'text') : input.setAttribute('type', 'password'); 
+        if (input.getAttribute('type') === 'text')
+        { 
+        PassBtn.innerHTML = '<i class="fa fa-eye fa-fw "></i>'; } 
+        else
+        { 
+        PassBtn.innerHTML = '<i class=" fa fa-eye-slash" aria-hidden="true"></i>'; } 
+        });	
+    </script>
+</body>
+</html>

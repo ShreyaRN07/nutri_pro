@@ -1,0 +1,73 @@
+create table book(bookid varchar(10) primary key,bookname varchar(20),authid varchar(20) references author(authid), publisher varchar(20),branchid varchar(20) references branch(branchid));
+create table borrow(USN varchar(20) references student(USN),bookid varchar(20) references book(bookid),b_date date);
+insert into branch values('m1','MCA','C.H.vanipriya');
+insert into branch values('m2','Mechanical','M.Manjunath');
+insert into branch values('m3','Mathematics','Suresh.J');
+insert into branch values('c1','Chemistry','Darshan.K');
+insert into branch values('b1','Biology','Arundhati.B');
+insert into branch values('e1','Electrical','Pushpa.L');
+
+insert into student values(101,'Ramesh','Shivamogga','m1',2);
+insert into student values(102,'Jill','Bangalore','m3',1);
+insert into student values(103,'Shreedevi','Honnavar','b1',2);
+insert into student values(104,'Shakuntala','Hasan','m1',2);
+insert into student values(105,'Sangam','Dharwad','e1',3);
+insert into student values(106,'Arun','Gujarat','m1',2);
+insert into student values(107,'Sharan','Joida','m2',3);
+insert into student values(108,'Gayatri','Sirsi','m1',1);
+insert into student values(109,'Saroja','Ankola','m1',2);
+
+insert into author values('a01','ArundhatiRoy','India',40);
+insert into author values('a02','JSmith','America',56);
+insert into author values('a03','DavidSmith','Italy',47);
+insert into author values('a04','BhavaniSingh','Zimbabve',67);
+insert into author values('a05','ShaanSarja','India',40);
+insert into author values('a06','HuenTsang','China',48);
+insert into author values('a07','ChetanBhagwat','India',50);
+insert into author values('a08','Shakesphere','Britain',46);
+
+insert into book values('b01','TheDeathInTheAfternoon','a03','Sourav','m1');
+insert into book values('b02','RomeoAndJuliet','a08','Paaras','m3');
+insert into book values('b03','TheBlackRose','a08','Sourav','m2');
+insert into book values('b04','DareDevils','a04','Parv','e1');
+insert into book values('b05','ForTheWealthOfNation','a05','RK','c1');
+insert into book values('b06','SnowWhite','a06','Parv','b1');
+insert into book values('b07','Volcanoes','a02','RK','m1');
+insert into book values('b08','2States','a07','Sourav','e1');
+insert into book values('b09','Catholics','a08','Parv','m2');
+insert into book values('b10','Portuguese','a01','RK','m1');
+
+insert into borrow values(101,'b03','02-05-2024');
+insert into borrow values(103,'b01','09-01-2024');
+insert into borrow values(102,'b05','10-02-2024');
+insert into borrow values(105,'b10','10-11-2024');
+insert into borrow values(102,'b09','29-06-2024');
+insert into borrow values(103,'b03','09-01-2024');
+insert into borrow values(103,'b07','09-01-2024');
+insert into borrow values(103,'b02','19-09-2024');
+insert into borrow values(103,'b06','05-03-2024');
+insert into borrow values(103,'b09','19-01-2024');
+
+1. select * from student where sem='2'and branchid in(select branchid from branch where bname='MCA');
+2. select USN from student where USN not in (select USN from borrow); 
+3. select s.USN,s.name,br.bname,bk.bookname,a.authname,bo.b_date from student s,branch br,author a,book bk,borrow bo where s.USN=bo.USN 
+and br.branchid=s.branchid and bk.bookid=bo.bookid and a.authid=bk.authid and s.sem=2 and br.bname='MCA';
+4. select authname, count(*) from author a,book b where a.authid=b.authid group by authname;
+5. select * from student 
+   where USN in (
+   select USN from borrow 
+   group by USN 
+   having count(USN)>2);
+6. select * from student 
+	where USN in (
+	select USN from borrow bw,book b
+	where bw.bookid=b.bookid 
+	group by USN 
+	having count(distinct authid)>1);
+7. select bookname from book order by bookname DESC;
+8. select * from student 
+	where USN in (
+	select USN from borrow bw,book b 
+	where b.bookid=bw.bookid
+	group by USN 
+	having count(distinct publisher)=1);

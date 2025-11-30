@@ -1,0 +1,37 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Composer
+/composer.lock
+
+# PHPStorm
+*.iml
+
+# Uploaded user content (optional: include if you want uploads under version control)
+# Uncomment to ignore large uploaded files
+#uploads/
+
+# Database dumps (optional)
+#db/*.sql
+
+# Windows image file cache
+ehthumbs.db
+
+# npm
+package-lock.json

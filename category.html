@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age-Based Nutrients & Foods</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+	<!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom right, #1a1a1a, #333);
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #FEA116;
+            padding: 20px;
+            text-align: center;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        h1 {
+            margin: 0;
+        }
+        .dropdown-container {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        select {
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            background-color: #FEA116;
+            color: white;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            appearance: none;
+            position: relative;
+        }
+        .content-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 60vh;
+        }
+        .content {
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+            width: 70%;
+            display: none;
+        }
+        h2 {
+            font-size: 1.8em;
+            color: #FEA116;
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+        img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        footer {
+            text-align: center;
+            color: #ddd;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Age-Based Nutrients & Foods Guide</h1>
+</header>
+
+<div class="dropdown-container">
+    <select id="ageDropdown" onchange="showContent()">
+        <option value="">Select Age Group</option>
+        <option value="infant">Infants (0-2 years)</option>
+        <option value="child">Children (3-12 years)</option>
+        <option value="teen">Teens (13-18 years)</option>
+        <option value="adult">Adults (19-60 years)</option>
+        <option value="senior">Seniors (60+ years)</option>
+    </select>
+</div>
+
+<div class="content-container">
+    <div id="infant" class="content">
+        <img src="https://via.placeholder.com/600x400?text=Infants+(0-2+years)" alt="Infants Nutrients">
+        <h2>Infants (0-2 years)</h2>
+        <p><strong>Essential Nutrients:</strong> Breast milk or formula for iron, calcium, vitamin D. Gradually introduce mashed fruits and vegetables.</p>
+        <p><strong>Foods:</strong> Breast milk, iron-fortified cereals, pureed fruits like bananas, and vegetables such as sweet potatoes and carrots.</p>
+    </div>
+    
+    <div id="child" class="content">
+        <img src="https://via.placeholder.com/600x400?text=Children+(3-12+years)" alt="Children Nutrients">
+        <h2>Children (3-12 years)</h2>
+        <p><strong>Essential Nutrients:</strong> Protein, calcium, iron, vitamins A and C.</p>
+        <p><strong>Foods:</strong> Lean meats, dairy products, colorful vegetables, whole grains, and fruit.</p>
+    </div>
+
+    <div id="teen" class="content">
+        <img src="https://via.placeholder.com/600x400?text=Teens+(13-18+years)" alt="Teens Nutrients">
+        <h2>Teens (13-18 years)</h2>
+        <p><strong>Essential Nutrients:</strong> Protein, calcium, vitamin D, iron, and zinc for growth and development.</p>
+        <p><strong>Foods:</strong> Milk, eggs, lean meats, leafy greens, and whole grains. Avoid sugary foods.</p>
+    </div>
+
+    <div id="adult" class="content">
+        <img src="https://via.placeholder.com/600x400?text=Adults+(19-60+years)" alt="Adults Nutrients">
+        <h2>Adults (19-60 years)</h2>
+        <p><strong>Essential Nutrients:</strong> Fiber, lean protein, healthy fats, and calcium.</p>
+        <p><strong>Foods:</strong> Lean meats, fish, whole grains, fruits, vegetables, and nuts. Stay hydrated and avoid excess sugar and sodium.</p>
+    </div>
+
+    <div id="senior" class="content">
+        <img src="https://via.placeholder.com/600x400?text=Seniors+(60+years)" alt="Seniors Nutrients">
+        <h2>Seniors (60+ years)</h2>
+        <p><strong>Essential Nutrients:</strong> Vitamin D, calcium, fiber, and omega-3s to support bone health and cardiovascular health.</p>
+        <p><strong>Foods:</strong> Fortified dairy products, fatty fish, green leafy vegetables, nuts, seeds, and fruits like berries.</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2024 Age-Based Nutrition Guide</p>
+</footer>
+
+<script>
+    function showContent() {
+        // Hide all content sections
+        document.querySelectorAll('.content').forEach(function(section) {
+            section.style.display = 'none';
+        });
+
+        // Get the selected value from the dropdown
+        var ageGroup = document.getElementById('ageDropdown').value;
+
+        // Display the relevant content based on selected value
+        if (ageGroup) {
+            document.getElementById(ageGroup).style.display = 'block';
+        }
+    }
+</script>
+<!-- Footer Start -->
+<div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-3 col-md-6">
+                <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">NutriPro</h4>
+                <a class="btn btn-link" href="">About Us</a>
+                <a class="btn btn-link" href="">Contact Us</a>
+                <a class="btn btn-link" href="">Blog</a>
+                <a class="btn btn-link" href="">Privacy Policy</a>
+                <a class="btn btn-link" href="">Terms & Condition</a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Contact</h4>
+                <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>123 Street, New York, USA</p>
+                <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+012 345 67890</p>
+                <p class="mb-2"><i class="fa fa-envelope me-3"></i>info@nutripro.com</p>
+                <div class="d-flex pt-2">
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Get in Touch</h4>
+                <p>Feel free to contact us with any questions or concerns.</p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Newsletter</h4>
+                <p>Stay up-to-date with the latest news and updates from NutriPro.</p>
+                <div class="position-relative mx-auto" style="max-width: 400px;">
+                    <input class="form-control border-primary w-100 py-3 ps-4 pe-5" type="text" placeholder="Your email">
+                    <button type="button" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">SignUp</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="copyright">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="border-bottom" href="#">NutriPro</a>, All Right Reserved. 
+							
+							
+							Designed By <a class="border-bottom" >Shreya and Raksha</a><br><br>
+                          
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="footer-menu">
+                        <a href="uindex.html">Home</a>
+                        <a href="uindex.html">Blog</a>
+                        <a href="">Help</a>
+                        <a href="">FQAs</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+</body>
+</html>

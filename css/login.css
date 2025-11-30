@@ -1,0 +1,85 @@
+body {
+    background-color: #fea116;
+    font-family: 'Nunito Sans', sans-serif;
+	background-image:url("img/nw1.png");
+}
+
+.login-form {
+    background-color: #fff;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;
+}
+
+.login-form h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-form .form-group {
+    margin-bottom: 20px;
+}
+
+.login-form .form-control {
+    background-color: #fea116;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.login-form .form-control:focus {
+    background-color: #fff;
+    border: 1px solid #fea116;
+}
+
+.login-form .btn-primary {
+    background-color: #fea116;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.login-form .btn-primary:hover {
+    background-color: #fff;
+    border: 1px solid #fea116;
+    color: #fea116;
+}
+
+.login-form .float-right {
+    float: right;
+    margin-top: 10px;
+}
+
+.login-form .float-left {
+    float: left;
+    margin-top: 10px;
+}
+
+.login-form .fa {
+    margin-right: 10px;
+}
+
+.login-form .fa-eye-slash {
+    margin-left: 10px;
+}
+
+.login-form .fa-eye {
+    margin-left: 10px;
+}
+
+/* Animation */
+.login-form {
+    animation: fadeIn 2s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
